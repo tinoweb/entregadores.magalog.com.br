@@ -1,0 +1,544 @@
+/* Reset e Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #0066FF;
+    --secondary-color: #003D99;
+    --text-dark: #1A1A1A;
+    --text-gray: #666666;
+    --bg-light: #F5F5F5;
+    --white: #FFFFFF;
+    --gradient-start: #0066FF;
+    --gradient-end: #00BFFF;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 60px;
+}
+
+/* Header */
+.header {
+    background: var(--white);
+    padding: 15px 0;
+    box-shadow: none;
+    border-bottom: 1px solid #E5E5E5;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 32px;
+}
+
+.header-link {
+    color: var(--text-gray);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.header-link:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    background: var(--white);
+    padding: 60px 0 80px;
+    color: var(--text-dark);
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 550px;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    color: var(--text-dark);
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    opacity: 1;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+.hero-image {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--primary-color);
+    color: var(--white);
+    border: none;
+    padding: 14px 32px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Vantagens Section */
+.vantagens {
+    padding: 60px 0 70px;
+    text-align: center;
+    background: rgb(247, 247, 247);
+    width: 100%;
+    margin: 0;
+}
+
+.vantagens h2 {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--primary-color);
+}
+
+.vantagens .subtitle {
+    font-size: 16px;
+    color: var(--text-dark);
+    max-width: 700px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+}
+
+.vantagens-image {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.vantagens-image img {
+    width: 100%;
+    height: auto;
+}
+
+/* Benefits Cards Section */
+.benefits-cards {
+    padding: 60px 0;
+    background: var(--white);
+}
+
+.cards-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+    flex: 1;
+    min-width: 300px;
+    max-width: 380px;
+    height: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    position: relative;
+    cursor: pointer;
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-content {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.card-image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.card-image-container img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+.hover-image {
+    opacity: 1;
+    z-index: 1;
+}
+
+.color-image {
+    opacity: 0;
+    z-index: 2;
+}
+
+.benefit-card:hover .hover-image {
+    opacity: 0;
+}
+
+.benefit-card:hover .color-image {
+    opacity: 1;
+}
+
+/* Como Funciona Section */
+.como-funciona {
+    padding: 60px 0;
+    background: var(--primary-color);
+    color: var(--white);
+}
+
+.como-funciona h2 {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.steps-container {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: nowrap;
+}
+
+.step {
+    flex: 1;
+    max-width: 180px;
+    text-align: center;
+}
+
+.step-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    background: transparent;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.step:hover .step-icon {
+    transform: scale(1.1);
+}
+
+.step-icon img {
+    width: 40px;
+    height: 40px;
+    filter: brightness(0) saturate(100%) invert(85%) sepia(85%) saturate(2000%) hue-rotate(0deg) brightness(105%) contrast(105%);
+}
+
+.step h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    line-height: 1.3;
+}
+
+.step p {
+    font-size: 13px;
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+.step-divider {
+    width: 80px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.2);
+    position: relative;
+    margin-top: 30px;
+    flex-shrink: 0;
+}
+
+.step-divider::before {
+    content: '';
+    position: absolute;
+    right: -2px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 0;
+    border-left: 6px solid rgba(255, 255, 255, 0.2);
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+}
+
+/* Requisitos Section */
+.requisitos {
+    padding: 80px 0;
+    background: var(--white);
+}
+
+.requisitos h2 {
+    font-size: 36px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+    color: var(--text-dark);
+}
+
+.requisitos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 120px;
+    margin-bottom: 50px;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.requisito-item {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: none;
+    text-align: left;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.requisito-item:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.requisito-icon {
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    flex-shrink: 0;
+}
+
+.requisito-icon svg {
+    width: 40px;
+    height: 40px;
+}
+
+.requisito-content {
+    flex: 1;
+}
+
+.requisito-item h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-dark);
+}
+
+.requisito-item p {
+    font-size: 14px;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.cta-center {
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background: var(--white);
+    padding: 40px 0 20px;
+    border-top: 1px solid #E5E5E5;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 16px;
+    transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover {
+    opacity: 0.7;
+}
+
+.footer-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-logo img {
+    height: 35px;
+    opacity: 1;
+}
+
+.footer-copyright {
+    text-align: center;
+    color: var(--text-gray);
+    font-size: 14px;
+}
+
+.footer-copyright strong {
+    color: var(--text-dark);
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+    }
+
+    .steps-container {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .step {
+        max-width: 100%;
+        padding: 30px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .step:last-child {
+        border-bottom: none;
+    }
+
+    .step-divider {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .vantagens h2,
+    .como-funciona h2,
+    .requisitos h2 {
+        font-size: 28px;
+    }
+
+    .vantagens .subtitle br {
+        display: none;
+    }
+
+    .requisitos-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .benefits-cards {
+        padding: 40px 0;
+    }
+
+    .cards-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .benefit-card {
+        width: 100%;
+        max-width: 100%;
+        min-width: auto;
+        height: 180px;
+        flex: none;
+    }
+
+    .card-image-container img {
+        object-fit: cover;
+    }
+}
+
+/* Animações */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-text,
+.hero-image,
+.vantagens h2,
+.requisito-item {
+    animation: fadeInUp 0.8s ease-out;
+}
